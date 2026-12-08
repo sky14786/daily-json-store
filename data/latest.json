@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-08T07:13:03.474373+00:00",
+  "generated_at_utc": "2026-12-08T18:54:30.923365+00:00",
   "overheat_threshold_1y_pct": 50.0,
   "counts": {
     "통과": 21,
@@ -334,36 +334,36 @@
       "name": "TIGER 미국S&P500",
       "benchmark": "SPY",
       "is_exact_match": true,
-      "benchmark_1d_pct": -0.95,
-      "usdkrw_1d_pct": 0.36,
-      "implied_overnight_pct": -0.59
+      "benchmark_1d_pct": 0.35,
+      "usdkrw_1d_pct": 0.25,
+      "implied_overnight_pct": 0.6
     },
     {
       "code": "458730",
       "name": "TIGER 미국배당다우존스",
       "benchmark": "SCHD",
       "is_exact_match": true,
-      "benchmark_1d_pct": -0.67,
-      "usdkrw_1d_pct": 0.36,
-      "implied_overnight_pct": -0.31
+      "benchmark_1d_pct": 0.37,
+      "usdkrw_1d_pct": 0.25,
+      "implied_overnight_pct": 0.62
     },
     {
       "code": "453650",
       "name": "KODEX 미국S&P500금융",
       "benchmark": "XLF",
       "is_exact_match": true,
-      "benchmark_1d_pct": -0.35,
-      "usdkrw_1d_pct": 0.36,
-      "implied_overnight_pct": 0.01
+      "benchmark_1d_pct": -0.18,
+      "usdkrw_1d_pct": 0.25,
+      "implied_overnight_pct": 0.07
     },
     {
       "code": "494840",
       "name": "TIGER 미국방산TOP10",
       "benchmark": "ITA",
       "is_exact_match": false,
-      "benchmark_1d_pct": -1.68,
-      "usdkrw_1d_pct": 0.36,
-      "implied_overnight_pct": -1.33
+      "benchmark_1d_pct": 0.21,
+      "usdkrw_1d_pct": 0.25,
+      "implied_overnight_pct": 0.46
     }
   ]
 }
