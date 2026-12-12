@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-11T23:48:23.486254+00:00",
+  "generated_at_utc": "2026-12-12T11:21:28.741943+00:00",
   "overheat_threshold_1y_pct": 50.0,
   "counts": {
     "통과": 11,
@@ -334,8 +334,8 @@
       "benchmark": "SPY",
       "is_exact_match": true,
       "benchmark_1d_pct": 0.25,
-      "usdkrw_1d_pct": 0.6,
-      "implied_overnight_pct": 0.85
+      "usdkrw_1d_pct": -0.17,
+      "implied_overnight_pct": 0.08
     },
     {
       "code": "458730",
@@ -343,8 +343,8 @@
       "benchmark": "SCHD",
       "is_exact_match": true,
       "benchmark_1d_pct": -0.96,
-      "usdkrw_1d_pct": 0.6,
-      "implied_overnight_pct": -0.37
+      "usdkrw_1d_pct": -0.17,
+      "implied_overnight_pct": -1.13
     },
     {
       "code": "453650",
@@ -352,8 +352,8 @@
       "benchmark": "XLF",
       "is_exact_match": true,
       "benchmark_1d_pct": -0.66,
-      "usdkrw_1d_pct": 0.6,
-      "implied_overnight_pct": -0.06
+      "usdkrw_1d_pct": -0.17,
+      "implied_overnight_pct": -0.83
     },
     {
       "code": "494840",
@@ -361,8 +361,8 @@
       "benchmark": "ITA",
       "is_exact_match": false,
       "benchmark_1d_pct": 1.27,
-      "usdkrw_1d_pct": 0.6,
-      "implied_overnight_pct": 1.88
+      "usdkrw_1d_pct": -0.17,
+      "implied_overnight_pct": 1.1
     }
   ]
 }
