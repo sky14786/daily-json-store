@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-19T00:49:48.348778+00:00",
+  "generated_at_utc": "2026-12-19T12:37:43.868880+00:00",
   "overheat_threshold_1y_pct": 50.0,
   "counts": {
     "통과": 20,
@@ -334,9 +334,9 @@
       "name": "TIGER 미국S&P500",
       "benchmark": "SPY",
       "is_exact_match": true,
-      "benchmark_1d_pct": 1.15,
-      "usdkrw_1d_pct": 0.39,
-      "implied_overnight_pct": 1.54
+      "benchmark_1d_pct": 1.48,
+      "usdkrw_1d_pct": 0.61,
+      "implied_overnight_pct": 2.1
     },
     {
       "code": "458730",
@@ -344,8 +344,8 @@
       "benchmark": "SCHD",
       "is_exact_match": true,
       "benchmark_1d_pct": 1.48,
-      "usdkrw_1d_pct": 0.39,
-      "implied_overnight_pct": 1.88
+      "usdkrw_1d_pct": 0.61,
+      "implied_overnight_pct": 2.1
     },
     {
       "code": "453650",
@@ -353,8 +353,8 @@
       "benchmark": "XLF",
       "is_exact_match": true,
       "benchmark_1d_pct": 1.22,
-      "usdkrw_1d_pct": 0.39,
-      "implied_overnight_pct": 1.61
+      "usdkrw_1d_pct": 0.61,
+      "implied_overnight_pct": 1.84
     },
     {
       "code": "494840",
@@ -362,8 +362,8 @@
       "benchmark": "ITA",
       "is_exact_match": false,
       "benchmark_1d_pct": 2.45,
-      "usdkrw_1d_pct": 0.39,
-      "implied_overnight_pct": 2.85
+      "usdkrw_1d_pct": 0.61,
+      "implied_overnight_pct": 3.07
     }
   ]
 }
